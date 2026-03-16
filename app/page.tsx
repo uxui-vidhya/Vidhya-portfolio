@@ -108,22 +108,59 @@ const CERTIFICATIONS = [
 
 const WRITING = [
   {
-    year: "2025",
-    title: "FPM: A Culture of Engineering + Technology",
-    outlet: "Snap Technologies · Internal Talk",
-    cta: "View Deck",
-  },
-  {
-    year: "2024",
-    title: "Designing for LLM Systems",
-    outlet: "Grootan · Product UX Guild",
-    cta: "Read Case Study",
+    year: "2026",
+    title: "Designers Are Quietly Becoming Builders",
+    outlet: "LinkedIn · Post",
+    cta: "Read Post",
+    href: "https://www.linkedin.com/posts/vidhyasri-sathasivam_not-just-designing-the-interface-anymore-activity-7435696747827384320-psTg?utm_source=share&utm_medium=member_desktop&rcm=ACoAADLDyIgB1J1n3BPhcmj4Iu6V07Xf3luNDNs",
+    thumbnail: "/thumbnails/linkedin-thum1.jpeg",
   },
   {
     year: "2023",
-    title: "Design Thinking at Velocity",
-    outlet: "DesignBoat · Alumni Session",
-    cta: "Read Notes",
+    title: "Bento Box Design: The Trend Transforming the Web",
+    outlet: "Medium · Blog",
+    cta: "Read Blog",
+    href: "https://medium.com/@vidhyasrisathasivam1410/bento-box-design-the-trend-transforming-the-web-87b4034c2de7",
+    thumbnail: "https://miro.medium.com/v2/resize:fit:1400/format:webp/1*by8XSr5GNd8GFGX8rqgYNA.jpeg",
+  },
+];
+
+const TALKS = [
+  {
+    year: "2024",
+    title: "Designer's Imagination World",
+    outlet: "Frame Meetup (The Clan) · Community Talk",
+    description: "Spoke about how designers think and imagine — connected it with meme creation and one-line storytelling in the most delightful way.",
+    cta: "View Talk",
+    href: "https://www.linkedin.com/feed/update/urn:li:activity:7142373338059816960?updateEntityUrn=urn%3Ali%3Afs_updateV2%3A%28urn%3Ali%3Aactivity%3A7142373338059816960%2CFEED_DETAIL%2CEMPTY%2CDEFAULT%2Cfalse%29",
+    thumbnail: "https://media.licdn.com/dms/image/v2/D5622AQHcQEGpUqjRAQ/feedshare-shrink_800/B56ZWN3inVHQAg-/0/1741841904097?e=1775088000&v=beta&t=wJrq9tSq8rL7vynWomlsVvehdgk59N2FPayokeRkuiQ",
+  },
+  {
+    year: "2024",
+    title: "Getting into UI/UX Career",
+    outlet: "Tech-sphaera Club · Student Talk",
+    description: "Shared my personal career journey into UI/UX — what the field is, how I cracked it, and practical ways to get started and optimize your LinkedIn.",
+    cta: "View Talk",
+    href: "https://www.linkedin.com/posts/vidhyasri-sathasivam_session-activity-7180425837987463169-LOoA?utm_source=share&utm_medium=member_desktop&rcm=ACoAADLDyIgB1J1n3BPhcmj4Iu6V07Xf3luNDNs",
+    thumbnail: "https://media.licdn.com/dms/image/v2/D5622AQGyBg2WXwczKw/feedshare-shrink_800/B56ZWStOypGoAg-/0/1741923088272?e=1775088000&v=beta&t=B04wakUkL8udrA5YUW3XyuuTe405z9lzhE9qfLhRodg",
+  },
+  {
+    year: "2023",
+    title: "LinkedIn Masterclass",
+    outlet: "PSNA College · Virtual Talk",
+    description: "A virtual session for college students on how to set up, organize, and fully optimize their LinkedIn profile for opportunities.",
+    cta: "View Talk",
+    href: "https://www.linkedin.com/posts/vidhyasri-sathasivam_%F0%9D%90%83%F0%9D%90%9E%F0%9D%90%A9%F0%9D%90%9A%F0%9D%90%AB%F0%9D%90%AD%F0%9D%90%A6%F0%9D%90%9E%F0%9D%90%A7%F0%9D%90%AD-%F0%9D%90%A8%F0%9D%90%9F-%F0%9D%90%82%F0%9D%90%A8%F0%9D%90%A6%F0%9D%90%A9%F0%9D%90%AE%F0%9D%90%AD%F0%9D%90%9E%F0%9D%90%AB-activity-7121488789780254720-rIsE?utm_source=share&utm_medium=member_desktop&rcm=ACoAADLDyIgB1J1n3BPhcmj4Iu6V07Xf3luNDNs",
+    thumbnail: "https://media.licdn.com/dms/image/v2/D5622AQFyEnxRHK77Rw/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1697870522643?e=1775088000&v=beta&t=2fm_w2gyH8nnjVAM4H7Hp0O97t0EebjX63ry_UHtKg0",
+  },
+  {
+    year: "2023",
+    title: "UX/UI Design Bootcamp",
+    outlet: "PSNA College of Engineering & Technology · Workshop",
+    description: "A one-day hands-on bootcamp for first-year CS students covering user-centered design, design tools, and building visually appealing interfaces.",
+    cta: "View Talk",
+    href: "https://www.linkedin.com/posts/vidhyasri-sathasivam_bootcamp-vidhyasri-sathasivam-activity-7056136417051099136-0E5X?utm_source=share&utm_medium=member_desktop&rcm=ACoAADLDyIgB1J1n3BPhcmj4Iu6V07Xf3luNDNs",
+    thumbnail: "https://media.licdn.com/dms/image/v2/D5622AQEdERFW5Ixcuw/feedshare-shrink_800/B56ZVFf_StGsAg-/0/1740627770882?e=1775088000&v=beta&t=Yjc6xb1lYynic0aKQEWS3Dzayz8gVI_52BoUFBKkMz4",
   },
 ];
 
@@ -133,10 +170,12 @@ const WRITING = [
 
 function CornerBrackets({
   color = "border-red-600",
+  className = "",
 }: {
   color?: string;
+  className?: string;
 }) {
-  const base = "absolute w-3 h-3";
+  const base = `absolute w-3 h-3 ${className}`;
   return (
     <>
       <span className={`${base} top-0 left-0 border-t-2 border-l-2 ${color}`} />
@@ -159,13 +198,140 @@ function SectionDivider() {
   return <div className="h-px w-full bg-[#1E1E22]" />;
 }
 
+function FadeInSection({ children, delay = 0 }: { children: React.ReactNode; delay?: number }) {
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: 30 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, margin: "-80px" }}
+      transition={{ duration: 0.6, ease: "easeOut", delay }}
+    >
+      {children}
+    </motion.div>
+  );
+}
+
 /* ------------------------------------------------------------------ */
 /*  Page                                                               */
 /* ------------------------------------------------------------------ */
 
-import { useState } from "react";
+import { useState, useEffect, useCallback } from "react";
+import { motion, useMotionValue, useSpring, AnimatePresence } from "motion/react";
 import { RoleMatrixTitle } from "@/components/ui/role-matrix-title";
 import { PixelCat } from "@/components/ui/pixel-cat";
+import { MatrixText } from "@/components/ui/matrix-text";
+
+/* ------------------------------------------------------------------ */
+/*  Preloader                                                          */
+/* ------------------------------------------------------------------ */
+
+function Preloader({ onComplete }: { onComplete: () => void }) {
+  const [showText, setShowText] = useState(false);
+  const [progress, setProgress] = useState(0);
+
+  useEffect(() => {
+    const textTimer = setTimeout(() => setShowText(true), 1200);
+    const exitTimer = setTimeout(() => onComplete(), 3500);
+
+    const start = Date.now();
+    const duration = 3500;
+    let lastPct = 0;
+    const tick = () => {
+      const elapsed = Date.now() - start;
+      const pct = Math.min(100, Math.round((elapsed / duration) * 100));
+      if (pct !== lastPct) {
+        lastPct = pct;
+        setProgress(pct);
+      }
+      if (elapsed < duration) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+
+    return () => {
+      clearTimeout(textTimer);
+      clearTimeout(exitTimer);
+    };
+  }, [onComplete]);
+
+  const bracketSize = "w-5 h-5";
+  const springConfig = { type: "spring" as const, stiffness: 80, damping: 18 };
+
+  return (
+    <motion.div
+      className="fixed inset-0 z-[9999] bg-[#0C0C0C] flex items-center justify-center"
+      exit={{ y: "-100%", opacity: 0 }}
+      transition={{ duration: 0.7, ease: "easeInOut" }}
+    >
+      {/* Bracket frame container */}
+      <div className="relative w-[320px] h-[120px]">
+        {/* Top-left */}
+        <motion.span
+          className={`absolute ${bracketSize} border-t-2 border-l-2 border-[#FF0000]`}
+          initial={{ top: "-200%", left: "-200%" }}
+          animate={{ top: 0, left: 0 }}
+          transition={springConfig}
+        />
+        {/* Top-right */}
+        <motion.span
+          className={`absolute ${bracketSize} border-t-2 border-r-2 border-[#FF0000]`}
+          initial={{ top: "-200%", right: "-200%" }}
+          animate={{ top: 0, right: 0 }}
+          transition={springConfig}
+        />
+        {/* Bottom-left */}
+        <motion.span
+          className={`absolute ${bracketSize} border-b-2 border-l-2 border-[#FF0000]`}
+          initial={{ bottom: "-200%", left: "-200%" }}
+          animate={{ bottom: 0, left: 0 }}
+          transition={springConfig}
+        />
+        {/* Bottom-right */}
+        <motion.span
+          className={`absolute ${bracketSize} border-b-2 border-r-2 border-[#FF0000]`}
+          initial={{ bottom: "-200%", right: "-200%" }}
+          animate={{ bottom: 0, right: 0 }}
+          transition={springConfig}
+        />
+
+        {/* Text */}
+        <motion.div
+          className="absolute inset-0 flex items-center justify-center px-4"
+          initial={{ opacity: 0 }}
+          animate={{ opacity: showText ? 1 : 0 }}
+          transition={{ duration: 0.4 }}
+        >
+          {showText && (
+            <MatrixText
+              text="She doesn't just design. She engineers the feeling."
+              className="font-montserrat text-lg md:text-xl text-white font-semibold text-center"
+              containerClassName="justify-center"
+              initialDelay={0}
+              letterInterval={30}
+              letterAnimationDuration={150}
+              matrixColor="#FF0000"
+              matrixTextShadow="0 2px 8px rgba(255, 0, 0, 0.3)"
+            />
+          )}
+        </motion.div>
+      </div>
+
+      {/* Progress counter */}
+      <div className="absolute bottom-3 right-5 font-space-mono text-[11px] text-[#666]">
+        {progress}%
+      </div>
+
+      {/* Progress bar */}
+      <div className="absolute bottom-0 left-0 right-0 h-[2px] bg-[#1E1E22]">
+        <motion.div
+          className="h-full bg-[#FF0000]"
+          initial={{ width: "0%" }}
+          animate={{ width: "100%" }}
+          transition={{ duration: 3.5, ease: "linear" }}
+        />
+      </div>
+    </motion.div>
+  );
+}
 
 interface ActiveSkill {
   branch: string;
@@ -175,10 +341,35 @@ interface ActiveSkill {
 }
 
 export default function VHomepage() {
+  const [loading, setLoading] = useState(true);
+  const handlePreloaderComplete = useCallback(() => setLoading(false), []);
   const [activeSkill, setActiveSkill] = useState<ActiveSkill | null>(null);
+  const [hoveredThumbnail, setHoveredThumbnail] = useState("");
+  const [thumbnailMode, setThumbnailMode] = useState<"cover" | "contain">("cover");
+  const [hoveredCard, setHoveredCard] = useState<"linkedin" | "medium" | null>(null);
+
+  const cursorX = useMotionValue(0);
+  const cursorY = useMotionValue(0);
+  const springX = useSpring(cursorX, { stiffness: 300, damping: 30 });
+  const springY = useSpring(cursorY, { stiffness: 300, damping: 30 });
+
+  const handleArticleMouseMove = (e: React.MouseEvent) => {
+    cursorX.set(e.clientX < 260 ? e.clientX + 20 : e.clientX - 240);
+    cursorY.set(e.clientY + 20);
+  };
 
   return (
-    <main className="min-h-screen bg-[#0C0C0C] text-white font-montserrat">
+    <>
+      <AnimatePresence>
+        {loading && <Preloader onComplete={handlePreloaderComplete} />}
+      </AnimatePresence>
+
+      <motion.main
+        className="min-h-screen bg-[#0C0C0C] text-white font-montserrat"
+        initial={{ opacity: 0 }}
+        animate={{ opacity: loading ? 0 : 1 }}
+        transition={{ duration: 0.5, delay: 0.2 }}
+      >
       {/* ── Navigation ── */}
       <nav className="sticky top-0 z-50 flex justify-center py-4 px-4">
         <div className="flex w-full max-w-[1100px] items-center gap-4 px-5 md:px-8 h-12 rounded-full bg-[#09090A]/90 backdrop-blur-xl border border-white/[0.06] shadow-[0_20px_60px_rgba(0,0,0,0.7)]">
@@ -290,10 +481,11 @@ export default function VHomepage() {
       <SectionDivider />
 
       {/* ── Skills ── */}
-      <section
-        id="skills"
-        className="px-5 md:px-12 xl:px-[120px] py-14 md:py-20"
-      >
+      <FadeInSection>
+        <section
+          id="skills"
+          className="px-5 md:px-12 xl:px-[120px] py-14 md:py-20"
+        >
         <p className="text-[10px] font-semibold tracking-[0.4em] text-[#666] mb-4 md:mb-6">
           WHAT I BRING
         </p>
@@ -371,194 +563,414 @@ export default function VHomepage() {
             ))}
           </div>
         </div>
-      </section>
+        </section>
+      </FadeInSection>
 
       <SectionDivider />
 
       {/* ── Experience ── */}
-      <section
-        id="experience"
-        className="px-5 md:px-12 xl:px-[120px] py-14 md:py-20"
-      >
-        <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-8 md:mb-12">
-          <p className="text-[10px] font-semibold tracking-[0.4em] text-white">
-            EXPERIENCE
-          </p>
-          <div className="flex items-center gap-2 text-[#4A4A4C] text-[10px] md:text-[11px]">
-            <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path d="M3 3l7.07 16.97 2.51-7.39 7.39-2.51L3 3z" /></svg>
-            <span className="font-space-mono">
-              Hover to explore projects
-            </span>
+      <FadeInSection delay={0.1}>
+        <section
+          id="experience"
+          className="px-5 md:px-12 xl:px-[120px] py-14 md:py-20"
+        >
+          <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-8 md:mb-12">
+            <p className="text-[10px] font-semibold tracking-[0.4em] text-white">
+              EXPERIENCE
+            </p>
+            <div className="flex items-center gap-2 text-[#4A4A4C] text-[10px] md:text-[11px]">
+              <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path d="M3 3l7.07 16.97 2.51-7.39 7.39-2.51L3 3z" /></svg>
+              <span className="font-space-mono">
+                Hover to explore projects
+              </span>
+            </div>
           </div>
-        </div>
 
-        <div className="divide-y divide-[#333]">
-          {EXPERIENCE.map((exp) => (
-            <div
-              key={exp.company}
-              className="grid grid-cols-1 md:grid-cols-[320px_1fr] gap-6 md:gap-0 py-8 group"
-            >
-              <div className="space-y-2">
-                <p className="font-space-mono text-[11px] text-[#4A4A4C]">
-                  {exp.year}
-                </p>
-                <h3 className="text-lg font-bold">{exp.company}</h3>
-                <p className="font-space-mono text-xs text-[#666]">
-                  {exp.role}
-                </p>
-              </div>
-              <div className="space-y-4">
-                <p className="font-space-mono text-xs text-[#666] leading-relaxed">
-                  {exp.desc}
-                </p>
-                <div className="flex gap-2 flex-wrap">
-                  {exp.tags.map((t) => (
-                    <Tag key={t} label={t} />
-                  ))}
+          <div className="divide-y divide-[#333]">
+            {EXPERIENCE.map((exp) => (
+              <div
+                key={exp.company}
+                className="grid grid-cols-1 md:grid-cols-[320px_1fr] gap-6 md:gap-0 py-8 group"
+              >
+                <div className="space-y-2">
+                  <p className="font-space-mono text-[11px] text-[#4A4A4C]">
+                    {exp.year}
+                  </p>
+                  <h3 className="text-lg font-bold">{exp.company}</h3>
+                  <p className="font-space-mono text-xs text-[#666]">
+                    {exp.role}
+                  </p>
+                </div>
+                <div className="space-y-4">
+                  <p className="font-space-mono text-xs text-[#666] leading-relaxed">
+                    {exp.desc}
+                  </p>
+                  <div className="flex gap-2 flex-wrap">
+                    {exp.tags.map((t) => (
+                      <Tag key={t} label={t} />
+                    ))}
+                  </div>
                 </div>
               </div>
-            </div>
-          ))}
-        </div>
-      </section>
+            ))}
+          </div>
+        </section>
+      </FadeInSection>
 
       <SectionDivider />
 
       {/* ── Education ── */}
-      <section className="px-5 md:px-12 xl:px-[120px] py-14 md:py-20">
-        <p className="text-[10px] font-semibold tracking-[0.4em] text-white mb-8 md:mb-12">
-          EDUCATION
-        </p>
-        <div className="divide-y divide-[#333]">
-          {EDUCATION.map((edu) => (
-            <div
-              key={edu.institution}
-              className="grid grid-cols-1 md:grid-cols-[320px_1fr] gap-6 md:gap-0 py-8"
-            >
-              <div className="space-y-2">
-                <p className="font-space-mono text-[11px] text-[#4A4A4C]">
-                  {edu.year}
-                </p>
-                <h3 className="text-lg font-bold">{edu.institution}</h3>
-                <p className="font-space-mono text-xs text-[#666]">{edu.degree}</p>
-              </div>
-              <div className="space-y-4">
-                <p className="font-space-mono text-xs text-[#666] leading-relaxed">
-                  {edu.desc}
-                </p>
-                <div className="flex gap-2 flex-wrap">
-                  {edu.tags.map((t) => (
-                    <Tag key={t} label={t} />
-                  ))}
+      <FadeInSection delay={0.1}>
+        <section className="px-5 md:px-12 xl:px-[120px] py-14 md:py-20">
+          <p className="text-[10px] font-semibold tracking-[0.4em] text-white mb-8 md:mb-12">
+            EDUCATION
+          </p>
+          <div className="divide-y divide-[#333]">
+            {EDUCATION.map((edu) => (
+              <div
+                key={edu.institution}
+                className="grid grid-cols-1 md:grid-cols-[320px_1fr] gap-6 md:gap-0 py-8"
+              >
+                <div className="space-y-2">
+                  <p className="font-space-mono text-[11px] text-[#4A4A4C]">
+                    {edu.year}
+                  </p>
+                  <h3 className="text-lg font-bold">{edu.institution}</h3>
+                  <p className="font-space-mono text-xs text-[#666]">{edu.degree}</p>
+                </div>
+                <div className="space-y-4">
+                  <p className="font-space-mono text-xs text-[#666] leading-relaxed">
+                    {edu.desc}
+                  </p>
+                  <div className="flex gap-2 flex-wrap">
+                    {edu.tags.map((t) => (
+                      <Tag key={t} label={t} />
+                    ))}
+                  </div>
                 </div>
               </div>
-            </div>
-          ))}
-        </div>
-      </section>
+            ))}
+          </div>
+        </section>
+      </FadeInSection>
 
       <SectionDivider />
 
       {/* ── Certifications ── */}
-      <section className="px-5 md:px-12 xl:px-[120px] py-14 md:py-20">
-        <p className="text-[10px] font-semibold tracking-[0.4em] text-white mb-8 md:mb-12">
-          CERTIFICATIONS
-        </p>
-        <div className="divide-y divide-[#333]">
-          {CERTIFICATIONS.map((cert) => (
-            <div
-              key={cert.name}
-              className="grid grid-cols-1 md:grid-cols-[320px_1fr] gap-6 md:gap-0 py-8"
-            >
-              <div className="space-y-2">
-                <p className="font-space-mono text-[11px] text-[#4A4A4C]">
-                  {cert.year}
-                </p>
-                <h3 className="text-lg font-bold">{cert.name}</h3>
-                <p className="font-space-mono text-xs text-[#666]">{cert.issuer}</p>
-              </div>
-              <div className="space-y-4">
-                <p className="font-space-mono text-xs text-[#666] leading-relaxed">
-                  {cert.desc}
-                </p>
-                <div className="flex gap-2 flex-wrap">
-                  {cert.tags.map((t) => (
-                    <Tag key={t} label={t} />
-                  ))}
+      <FadeInSection delay={0.1}>
+        <section className="px-5 md:px-12 xl:px-[120px] py-14 md:py-20">
+          <p className="text-[10px] font-semibold tracking-[0.4em] text-white mb-8 md:mb-12">
+            CERTIFICATIONS
+          </p>
+          <div className="divide-y divide-[#333]">
+            {CERTIFICATIONS.map((cert) => (
+              <div
+                key={cert.name}
+                className="grid grid-cols-1 md:grid-cols-[320px_1fr] gap-6 md:gap-0 py-8"
+              >
+                <div className="space-y-2">
+                  <p className="font-space-mono text-[11px] text-[#4A4A4C]">
+                    {cert.year}
+                  </p>
+                  <h3 className="text-lg font-bold">{cert.name}</h3>
+                  <p className="font-space-mono text-xs text-[#666]">{cert.issuer}</p>
+                </div>
+                <div className="space-y-4">
+                  <p className="font-space-mono text-xs text-[#666] leading-relaxed">
+                    {cert.desc}
+                  </p>
+                  <div className="flex gap-2 flex-wrap">
+                    {cert.tags.map((t) => (
+                      <Tag key={t} label={t} />
+                    ))}
+                  </div>
                 </div>
               </div>
-            </div>
-          ))}
-        </div>
-      </section>
+            ))}
+          </div>
+        </section>
+      </FadeInSection>
 
       <SectionDivider />
 
-      {/* ── Writing / Talks ── */}
-      <section
-        id="writing"
-        className="px-5 md:px-12 xl:px-[120px] py-14 md:py-20"
-      >
-        <p className="text-[10px] font-semibold tracking-[0.4em] text-white mb-8 md:mb-12">
-          WRITING & TALKS
-        </p>
-        <div className="space-y-4 md:space-y-5">
-          {WRITING.map((item) => (
-            <article
-              key={item.title}
-              className="flex flex-col md:flex-row md:items-center justify-between gap-3 border-b border-[#26262A] pb-4 md:pb-5"
-            >
-              <div className="space-y-1">
-                <p className="font-space-mono text-[11px] text-[#4A4A4C]">
-                  {item.year}
-                </p>
-                <h3 className="text-sm md:text-base font-semibold">
-                  {item.title}
-                </h3>
-                <p className="font-space-mono text-[11px] text-[#666]">
-                  {item.outlet}
-                </p>
+      {/* ── Writing ── */}
+      <FadeInSection delay={0.1}>
+        <section
+          id="writing"
+          className="px-5 md:px-12 xl:px-[120px] py-14 md:py-20"
+        >
+          <p className="text-[10px] font-semibold tracking-[0.4em] text-white mb-8 md:mb-12">
+            TOP WRITINGS
+          </p>
+          <div className="space-y-4 md:space-y-5">
+            {WRITING.map((item, i) => (
+              <motion.article
+                key={item.title}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.5, ease: "easeOut", delay: i * 0.1 }}
+                className="flex flex-col md:flex-row md:items-center justify-between gap-3 border-b border-[#26262A] pb-4 md:pb-5"
+                onMouseMove={item.thumbnail ? handleArticleMouseMove : undefined}
+                onMouseEnter={() => {
+                  if (item.thumbnail) {
+                    setThumbnailMode("cover");
+                    setHoveredThumbnail(item.thumbnail);
+                  }
+                }}
+                onMouseLeave={() => setHoveredThumbnail("")}
+              >
+                <div className="space-y-1">
+                  <p className="font-space-mono text-[11px] text-[#4A4A4C]">
+                    {item.year}
+                  </p>
+                  <h3 className="text-sm md:text-base font-semibold">
+                    {item.title}
+                  </h3>
+                  <p className="font-space-mono text-[11px] text-[#666]">
+                    {item.outlet}
+                  </p>
+                </div>
+                {item.href ? (
+                  <a
+                    href={item.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="self-start md:self-auto text-[11px] font-space-mono tracking-[0.2em] uppercase text-red-500 hover:text-red-400 transition-colors"
+                  >
+                    {item.cta}
+                  </a>
+                ) : (
+                  <button className="self-start md:self-auto text-[11px] font-space-mono tracking-[0.2em] uppercase text-red-500 hover:text-red-400 transition-colors">
+                    {item.cta}
+                  </button>
+                )}
+              </motion.article>
+            ))}
+          </div>
+
+        {/* Profile cards */}
+        <div className="flex flex-wrap gap-4 mt-10 md:mt-14">
+          {/* LinkedIn */}
+          <div
+            className="relative flex-1 min-w-[260px] bg-[#111114] border border-[#26262A] p-6"
+            onMouseEnter={() => setHoveredCard("linkedin")}
+            onMouseLeave={() => setHoveredCard(null)}
+          >
+            <CornerBrackets
+              color={hoveredCard === "linkedin" ? "border-[#FF0000]" : "border-[#333333]"}
+              className="transition-colors duration-200"
+            />
+            <AnimatePresence>
+              {hoveredCard === "linkedin" && (
+                <motion.div
+                  initial={{ opacity: 0, y: 8 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: 8 }}
+                  transition={{ duration: 0.2 }}
+                  className="absolute bottom-full left-1/2 -translate-x-1/2 mb-3 z-10"
+                >
+                  <div className="relative bg-[#0C0C0C] border border-[#333] p-3 max-w-[220px] shadow-[0_8px_30px_rgba(0,0,0,0.6)]">
+                    <p className="font-space-mono text-[11px] text-[#999] leading-relaxed">
+                      I write about my day-to-day learnings, design experiments, and honest takes on building with AI. No fluff — just real flows and real progress.
+                    </p>
+                  </div>
+                </motion.div>
+              )}
+            </AnimatePresence>
+            <div className="flex items-center gap-3 mb-3">
+              <span className="flex items-center justify-center w-8 h-8 bg-[#0C0C0C] border border-[#333] font-bold text-sm text-white">in</span>
+              <div>
+                <p className="text-sm font-semibold">Vidhyasri Sathasivam</p>
+                <p className="font-space-mono text-[11px] text-[#4A4A4C]">@vidhyasri-sathasivam</p>
               </div>
-              <button className="self-start md:self-auto text-[11px] font-space-mono tracking-[0.2em] uppercase text-red-500 hover:text-red-400 transition-colors">
-                {item.cta}
-              </button>
-            </article>
-          ))}
+            </div>
+            <p className="font-space-mono text-[11px] text-[#666] leading-relaxed mb-4">
+              I design with AI · Shipping 2× faster
+            </p>
+            <a
+              href="https://www.linkedin.com/in/vidhyasri-sathasivam"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[11px] font-space-mono tracking-[0.2em] uppercase text-red-500 hover:text-red-400 transition-colors"
+            >
+              Visit Profile
+            </a>
+          </div>
+
+          {/* Medium */}
+          <div
+            className="relative flex-1 min-w-[260px] bg-[#111114] border border-[#26262A] p-6"
+            onMouseEnter={() => setHoveredCard("medium")}
+            onMouseLeave={() => setHoveredCard(null)}
+          >
+            <CornerBrackets
+              color={hoveredCard === "medium" ? "border-[#FF0000]" : "border-[#333333]"}
+              className="transition-colors duration-200"
+            />
+            <AnimatePresence>
+              {hoveredCard === "medium" && (
+                <motion.div
+                  initial={{ opacity: 0, y: 8 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: 8 }}
+                  transition={{ duration: 0.2 }}
+                  className="absolute bottom-full left-1/2 -translate-x-1/2 mb-3 z-10"
+                >
+                  <div className="relative bg-[#0C0C0C] border border-[#333] p-3 max-w-[220px] shadow-[0_8px_30px_rgba(0,0,0,0.6)]">
+                    <p className="font-space-mono text-[11px] text-[#999] leading-relaxed">
+                      I write about design, AI, and product thinking. And sometimes — hobbies, storytelling, and the things that quietly inspire my work.
+                    </p>
+                  </div>
+                </motion.div>
+              )}
+            </AnimatePresence>
+            <div className="flex items-center gap-3 mb-3">
+              <span className="flex items-center justify-center w-8 h-8 bg-[#0C0C0C] border border-[#333] font-bold text-sm text-white">M</span>
+              <div>
+                <p className="text-sm font-semibold">Vidhyasri Sathasivam</p>
+                <p className="font-space-mono text-[11px] text-[#4A4A4C]">@vidhyasrisathasivam1410</p>
+              </div>
+            </div>
+            <p className="font-space-mono text-[11px] text-[#666] leading-relaxed mb-4">
+              Writing about design, AI & product thinking
+            </p>
+            <a
+              href="https://medium.com/@vidhyasrisathasivam1410"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[11px] font-space-mono tracking-[0.2em] uppercase text-red-500 hover:text-red-400 transition-colors"
+            >
+              Visit Profile
+            </a>
+          </div>
         </div>
-      </section>
+        </section>
+      </FadeInSection>
+
+      <SectionDivider />
+
+      {/* ── Talks ── */}
+      <FadeInSection delay={0.1}>
+        <section className="px-5 md:px-12 xl:px-[120px] py-14 md:py-20">
+          <p className="text-[10px] font-semibold tracking-[0.4em] text-white mb-8 md:mb-12">
+            TOP TALKS
+          </p>
+          <div className="space-y-4 md:space-y-5">
+            {TALKS.map((item, i) => (
+              <motion.article
+                key={item.title}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.5, ease: "easeOut", delay: i * 0.1 }}
+                className="flex flex-col md:flex-row md:items-center justify-between gap-3 border-b border-[#26262A] pb-4 md:pb-5"
+                onMouseMove={item.thumbnail ? handleArticleMouseMove : undefined}
+                onMouseEnter={() => {
+                  if (item.thumbnail) {
+                    setThumbnailMode("contain");
+                    setHoveredThumbnail(item.thumbnail);
+                  }
+                }}
+                onMouseLeave={() => setHoveredThumbnail("")}
+              >
+                <div className="space-y-1">
+                  <p className="font-space-mono text-[11px] text-[#4A4A4C]">
+                    {item.year}
+                  </p>
+                  <h3 className="text-sm md:text-base font-semibold">
+                    {item.title}
+                  </h3>
+                  <p className="font-space-mono text-[11px] text-[#666]">
+                    {item.outlet}
+                  </p>
+                  <p className="text-[11px] text-[#555] font-space-mono mt-1 max-w-[480px]">
+                    {item.description}
+                  </p>
+                </div>
+                {item.href ? (
+                  <a
+                    href={item.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="self-start md:self-auto text-[11px] font-space-mono tracking-[0.2em] uppercase text-red-500 hover:text-red-400 transition-colors"
+                  >
+                    {item.cta}
+                  </a>
+                ) : (
+                  <button className="self-start md:self-auto text-[11px] font-space-mono tracking-[0.2em] uppercase text-red-500 hover:text-red-400 transition-colors">
+                    {item.cta}
+                  </button>
+                )}
+              </motion.article>
+            ))}
+          </div>
+        </section>
+      </FadeInSection>
+
+      {/* ── Cursor-following thumbnail preview ── */}
+      {hoveredThumbnail && (
+        <motion.div
+          className="fixed top-0 left-0 z-50 pointer-events-none"
+          style={{ x: springX, y: springY }}
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          exit={{ opacity: 0 }}
+          transition={{ duration: 0.2 }}
+        >
+          <div
+            className={`relative border border-[#1E1E22] shadow-[0_8px_30px_rgba(0,0,0,0.6)] ${
+              thumbnailMode === "contain"
+                ? "w-[240px] h-[180px] bg-[#0C0C0C]"
+                : "w-[220px] h-[160px]"
+            }`}
+          >
+            <CornerBrackets color="border-[#FF0000]" />
+            <img
+              src={hoveredThumbnail}
+              alt=""
+              className={`w-full h-full ${
+                thumbnailMode === "contain" ? "object-contain" : "object-cover"
+              }`}
+            />
+          </div>
+        </motion.div>
+      )}
 
       {/* ── Footer ── */}
-      <footer
-        id="contact"
-        className="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 px-5 md:px-12 xl:px-[120px] py-10 border-t border-[#1E1E22]"
-      >
-        <div className="space-y-2">
-          <p className="text-xl font-bold">vidhyasri.</p>
-          <p className="font-space-mono text-[11px] text-[#666]">
-            Product Designer · Chennai × Bangalore
-          </p>
-        </div>
-        <div className="flex flex-wrap items-center gap-4 md:gap-6 font-space-mono text-[11px]">
-          <a
-            href="#"
-            className="text-[#666] hover:text-white transition-colors"
-          >
-            LinkedIn
-          </a>
-          <a
-            href="#"
-            className="text-red-500 hover:text-red-400 transition-colors"
-          >
-            Interactive Portfolio
-          </a>
-          <a
-            href="mailto:vidhya@example.com"
-            className="text-[#666] hover:text-white transition-colors"
-          >
-            vidhya@example.com
-          </a>
-        </div>
-      </footer>
+      <FadeInSection>
+        <footer
+          id="contact"
+          className="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 px-5 md:px-12 xl:px-[120px] py-10 border-t border-[#1E1E22]"
+        >
+          <div className="space-y-2">
+            <p className="text-xl font-bold">vidhyasri.</p>
+            <p className="font-space-mono text-[11px] text-[#666]">
+              Product Designer · Chennai × Bangalore
+            </p>
+          </div>
+          <div className="flex flex-wrap items-center gap-4 md:gap-6 font-space-mono text-[11px]">
+            <a
+              href="#"
+              className="text-[#666] hover:text-white transition-colors"
+            >
+              LinkedIn
+            </a>
+            <a
+              href="#"
+              className="text-red-500 hover:text-red-400 transition-colors"
+            >
+              Interactive Portfolio
+            </a>
+            <a
+              href="mailto:vidhya@example.com"
+              className="text-[#666] hover:text-white transition-colors"
+            >
+              vidhya@example.com
+            </a>
+          </div>
+        </footer>
+      </FadeInSection>
 
       {/* ── Skill Detail Modal ── */}
       {activeSkill && (
@@ -620,7 +1032,8 @@ export default function VHomepage() {
           </div>
         </div>
       )}
-    </main>
+    </motion.main>
+    </>
   );
 }
 
